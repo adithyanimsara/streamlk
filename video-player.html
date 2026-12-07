@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Watch - StreamLK</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#0b0b0b;
+color:#fff;
+}
+
+header{
+padding:20px 5%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#111;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+color:#ff004f;
+}
+
+.back{
+text-decoration:none;
+color:white;
+background:#222;
+padding:10px 20px;
+border-radius:30px;
+}
+
+.container{
+width:90%;
+max-width:1400px;
+margin:auto;
+padding:30px 0;
+}
+
+.player-layout{
+display:grid;
+grid-template-columns:2fr 1fr;
+gap:30px;
+}
+
+.video-player{
+background:#111;
+border-radius:20px;
+overflow:hidden;
+}
+
+.video-player iframe{
+width:100%;
+height:600px;
+border:none;
+}
+
+.video-details{
+padding:25px;
+}
+
+.video-title{
+font-size:32px;
+margin-bottom:10px;
+}
+
+.meta{
+color:#aaa;
+margin-bottom:20px;
+}
+
+.description{
+line-height:1.8;
+color:#cfcfcf;
+}
+
+.actions{
+display:flex;
+gap:15px;
+margin-top:25px;
+flex-wrap:wrap;
+}
+
+.btn{
+padding:12px 25px;
+border:none;
+border-radius:30px;
+cursor:pointer;
+font-weight:600;
+}
+
+.like{
+background:#ff004f;
+color:white;
+}
+
+.share{
+background:#222;
+color:white;
+}
+
+.watchlater{
+background:#333;
+color:white;
+}
+
+.sidebar{
+background:#111;
+padding:20px;
+border-radius:20px;
+}
+
+.sidebar h2{
+margin-bottom:20px;
+}
+
+.related{
+display:flex;
+gap:15px;
+margin-bottom:20px;
+background:#181818;
+padding:10px;
+border-radius:15px;
+transition:.3s;
+cursor:pointer;
+}
+
+.related:hover{
+background:#242424;
+}
+
+.related img{
+width:140px;
+height:80px;
+object-fit:cover;
+border-radius:10px;
+}
+
+.related h4{
+font-size:15px;
+}
+
+.related p{
+font-size:12px;
+color:#888;
+margin-top:5px;
+}
+
+.comments{
+margin-top:50px;
+background:#111;
+padding:30px;
+border-radius:20px;
+}
+
+.comments h2{
+margin-bottom:20px;
+}
+
+.comment-box textarea{
+width:100%;
+height:120px;
+background:#1a1a1a;
+border:none;
+outline:none;
+padding:15px;
+color:white;
+border-radius:15px;
+resize:none;
+}
+
+.comment-box button{
+margin-top:15px;
+background:#ff004f;
+color:white;
+border:none;
+padding:12px 30px;
+border-radius:30px;
+cursor:pointer;
+}
+
+.comment{
+margin-top:20px;
+padding:15px;
+background:#1a1a1a;
+border-radius:15px;
+}
+
+footer{
+margin-top:60px;
+padding:30px;
+text-align:center;
+color:#777;
+background:#111;
+}
+
+@media(max-width:1000px){
+
+.player-layout{
+grid-template-columns:1fr;
+}
+
+.video-player iframe{
+height:350px;
+}
+
+.video-title{
+font-size:24px;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<header>
+
+<div class="logo">StreamLK</div>
+
+<a href="index.html" class="back">⬅ Back</a>
+
+</header>
+
+<div class="container">
+
+<div class="player-layout">
+
+<div>
+
+<div class="video-player">
+
+<iframe
+src="https://www.youtube.com/embed/jNQXAC9IVRw"
+allowfullscreen>
+</iframe>
+
+</div>
+
+<div class="video-details">
+
+<h1 class="video-title">
+Cyber City: Episode 01
+</h1>
+
+<div class="meta">
+⭐ 9.2 Rating | 2026 | Sci‑Fi | 2M Views
+</div>
+
+<p class="description">
+
+Welcome to Cyber City.
+A futuristic world where artificial intelligence,
+advanced technology and powerful corporations
+control every aspect of life.
+
+Follow the journey of a young hacker who
+uncovers secrets that could change the future
+of humanity forever.
+
+</p>
+
+<div class="actions">
+
+<button class="btn like">
+👍 Like
+</button>
+
+<button class="btn share">
+📤 Share
+</button>
+
+<button class="btn watchlater">
+➕ Watch Later
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="sidebar">
+
+<h2>🔥 Related Videos</h2>
+
+<div class="related">
+<img src="https://picsum.photos/300/180?1">
+<div>
+<h4>Future Earth</h4>
+<p>1.4M Views</p>
+</div>
+</div>
+
+<div class="related">
+<img src="https://picsum.photos/300/180?2">
+<div>
+<h4>Digital Wars</h4>
+<p>2.8M Views</p>
+</div>
+</div>
+
+<div class="related">
+<img src="https://picsum.photos/300/180?3">
+<div>
+<h4>Lost Kingdom</h4>
+<p>900K Views</p>
+</div>
+</div>
+
+<div class="related">
+<img src="https://picsum.photos/300/180?4">
+<div>
+<h4>Dark Horizon</h4>
+<p>5.2M Views</p>
+</div>
+</div>
+
+<div class="related">
+<img src="https://picsum.photos/300/180?5">
+<div>
+<h4>The Last Planet</h4>
+<p>3.1M Views</p>
+</div>
+</div>
+
+</div>
+
+</div>
+
+<div class="comments">
+
+<h2>💬 Comments</h2>
+
+<div class="comment-box">
+
+<textarea placeholder="Write a comment..."></textarea>
+
+<button>
+Post Comment
+</button>
+
+</div>
+
+<div class="comment">
+<strong>Adithya</strong><br>
+Amazing episode! Waiting for the next one.
+</div>
+
+<div class="comment">
+<strong>User123</strong><br>
+The visual effects are really good.
+</div>
+
+</div>
+
+</div>
+
+<footer>
+
+© 2026 StreamLK Platform
+
+</footer>
+
+</body>
+</html>
